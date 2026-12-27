@@ -5,11 +5,10 @@ it produces (letters from `ASSIGNMENT.md`). Once phase 2 works, phases 3, 4 and 
 
 ## Phase 0: decisions (before any install)
 
-- **Production machine.** The defense is demoed from a laptop, so Jenkins, Tomcat, Gatling and the Selenium runner
-  should all live on the laptop that will be on the projector. Proposal: one laptop is "production", the others
-  develop and push to GitHub.
-- **Tomcat folder name.** Must include our names. Proposal: `nathan-anita-or-leonid`.
-- **Due date and defense date.**
+- **Production machine. Decided:** Jenkins, Tomcat, Gatling, the Selenium runner and the tunnel all run on
+  Nathan's MacBook Pro at home; he presents from his MacBook Air. The others develop and push to GitHub.
+- **Tomcat folder name. Decided:** `nathan-anita-or-leonid`.
+- **Dates. Decided:** submission 2027-01-09, defense 2027-01-10.
 
 ## Phase 1: the web app (scenario step 1) → items a, c
 
@@ -21,7 +20,7 @@ it produces (letters from `ASSIGNMENT.md`). Once phase 2 works, phases 3, 4 and 
 
 ## Phase 2: Git, GitHub and deploy by Jenkins (steps 2, 3, 4) → items b, d
 
-- Install Jenkins LTS on the production laptop. Tomcat runs on Java 21 (see `AGENTS.md`, Versions).
+- Install Jenkins LTS on the production machine (Nathan's Pro). Tomcat runs on Java 21 (see `AGENTS.md`, Versions).
 - Job `deploy-to-tomcat`: pulls this repo and copies `app/` into `webapps/<folder>/`.
 - Trigger: **Poll SCM every minute.** A local Jenkins can't receive GitHub webhooks without a public address, and
   polling is enough for defense item D, where a live push has to reach Tomcat by itself.
@@ -66,9 +65,9 @@ it produces (letters from `ASSIGNMENT.md`). Once phase 2 works, phases 3, 4 and 
 
 ## Phase 7 (bonus, +10): public address (step 5). Live since 2026-12-27
 
-- **https://devops.automate-s.com/** : a Cloudflare Tunnel from Nathan's laptop to the local Tomcat, with no port opened on any router. Nathan's domain `automate-s.com` and its main site are untouched; only a `devops` DNS record was added.
+- **https://devops.automate-s.com/** : a Cloudflare Tunnel from Nathan's MacBook Pro to its local Tomcat, with no port opened on any router. Nathan's domain `automate-s.com` and its main site are untouched; only a `devops` DNS record was added.
 - The tunnel routes only `/nathan-anita-or-leonid/`; the bare address forwards to it (Tomcat's `ROOT` app is a one-line redirect); every other Tomcat path answers 404, because Tomcat 8.5 is past end of life.
-- The tunnel's config and key stay on Nathan's laptop, never in this repo.
+- The tunnel's config and key stay on Nathan's Pro, never in this repo.
 - Still to check: Cloudflare may slow or block high request rates, which would spoil the Gatling graphs (phase 5).
 - Point the monitor (UptimeRobot), Selenium and Gatling at the public address, and rerun phases 3 to 6.
 - Risk: the tunnel adds latency and its own limits, and the graphs must still look good. Measure, don't assume.
@@ -76,6 +75,8 @@ it produces (letters from `ASSIGNMENT.md`). Once phase 2 works, phases 3, 4 and 
 
 ## Phase 8: submission and defense
 
+- **Submission by email: 2027-01-09. Defense: 2027-01-10.**
+- Defense setup: everything runs on Nathan's MacBook Pro at home; he presents it from his MacBook Air.
 - Every teammate can run the app on their own laptop (`SETUP.md`), so any of us can present.
 - Collect the 12 items in `submission/`, write the explanations, and send the email.
 - Rehearse the defense: a live code change, the push, Jenkins deploys it, then steps 6 to 10, all within 15 minutes.
