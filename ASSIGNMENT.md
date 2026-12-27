@@ -1,7 +1,15 @@
 # The assignment
 
 Final project of "Introduction to DevOps" at HIT, lecturer Moshe Mamia. Shown in class on 2026-12-27.
-Transcribed from the class slides.
+Transcribed from the class slides. The original photos are in `slides/`; if the text here and a photo disagree,
+the photo wins. The lecturer's email address is blurred in the photos because this repo is public.
+
+| Photo | What it shows |
+|---|---|
+| [`slides/1-scenario.jpg`](slides/1-scenario.jpg) | Background and the 10 scenario steps |
+| [`slides/2-deliverables.jpg`](slides/2-deliverables.jpg) | The steps again and submission items a to i |
+| [`slides/3-deliverables-k-l.jpg`](slides/3-deliverables-k-l.jpg) | Submission items a to l and the start of the defense |
+| [`slides/4-defense-and-tips.jpg`](slides/4-defense-and-tips.jpg) | Defense instructions and the lecturer's tips |
 
 ## Background
 
