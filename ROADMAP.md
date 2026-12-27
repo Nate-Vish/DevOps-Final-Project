@@ -64,9 +64,12 @@ it produces (letters from `ASSIGNMENT.md`). Once phase 2 works, phases 3, 4 and 
 - Jobs `gatling-max-limit`, `gatling-load`, `gatling-stress` each run `gatling.sh -rm local -s <class>` and archive the report.
 - **Done:** two reports, each with a terminal summary screenshot, a PDF, and a written "what happened in the system".
 
-## Phase 7 (bonus, +10): public address (step 5). Decided: we do it
+## Phase 7 (bonus, +10): public address (step 5). Live since 2026-12-27
 
-- Expose Tomcat on a subdomain of `automate-s.com` (Nathan's domain; its DNS is on Cloudflare) through a Cloudflare Tunnel, with no port opened on any router. Proposed name: `devops.automate-s.com` (not final). Only Nathan can create the DNS entry.
+- **https://devops.automate-s.com/** : a Cloudflare Tunnel from Nathan's laptop to the local Tomcat, with no port opened on any router. Nathan's domain `automate-s.com` and its main site are untouched; only a `devops` DNS record was added.
+- The tunnel routes only `/nathan-anita-or-leonid/`; the bare address forwards to it (Tomcat's `ROOT` app is a one-line redirect); every other Tomcat path answers 404, because Tomcat 8.5 is past end of life.
+- The tunnel's config and key stay on Nathan's laptop, never in this repo.
+- Still to check: Cloudflare may slow or block high request rates, which would spoil the Gatling graphs (phase 5).
 - Point the monitor (UptimeRobot), Selenium and Gatling at the public address, and rerun phases 3 to 6.
 - Risk: the tunnel adds latency and its own limits, and the graphs must still look good. Measure, don't assume.
 - **Done:** everything from phases 3 to 6 also passes against the public URL.
