@@ -53,6 +53,9 @@ Nathan (repo owner), Anita, Or, Leonid.
 
 ## How we work
 
+- **Manual first (team rule, 2026-12-27).** The lecturer asks how we did each step, so we do it ourselves, by hand:
+  in the Jenkins web UI, in the terminal, in the browser. Agents guide step by step (what to click or type, why, and
+  what you should see), then check the result. An agent does not run a step for us unless we ask it to.
 - Branch per task, pull request into `main`, one teammate looks at it before merging.
 - Write the task you're taking as a GitHub issue first, so two people don't build the same thing.
 - **This repo is public.** No passwords, tokens, API keys, personal phone numbers or home IP addresses in it.
