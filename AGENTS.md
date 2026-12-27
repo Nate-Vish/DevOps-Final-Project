@@ -10,7 +10,8 @@ Selenium and load tested with Gatling, each triggered from Jenkins. The full tas
 
 ## Status
 
-- 2026-12-27: repo opened. Nothing built yet.
+- 2026-12-27: repo opened. Roadmap written (`ROADMAP.md`).
+- 2026-12-27: phase 1 done: `app/` runs in Tomcat 8.5.100 as `webapps/nathan-anita-or-leonid/`, copied by hand until Jenkins does it in phase 2.
 - Keep this list current. One line per change of state, with the date.
 
 ## Team
@@ -23,7 +24,8 @@ Nathan (repo owner), Anita, Or, Leonid.
 - Due date and defense date.
 - Where the pipeline runs for the defense. It has to be demoed from a laptop.
 - Selenium IDE (`.side` file, item f) versus Playwright. The submission names `.side`, so Selenium IDE is the safe pick.
-- The bonus: a public address for the app.
+- The bonus: a public address for the app. Proposal: `devops.automate-s.com` through a Cloudflare Tunnel (see `ROADMAP.md`, phase 7).
+- Whether a Jenkins status check counts as the "monitor tool" for item e, or UptimeRobot is needed.
 
 ## Planned layout
 
@@ -47,7 +49,8 @@ Nathan (repo owner), Anita, Or, Leonid.
 
 ## Versions we use
 
-- Tomcat 8.5.100 (the version from class). Tomcat 8.5 cannot compile some JSP under Java 21; use Java 17.
+- Tomcat 8.5.100 (the version from class), running on Java 21. Its JSP compiler is older than Java 21 and fails on
+  some calls (`System.getProperty` gave "System cannot be resolved"). Keep JSP code plain; if that error appears, run Tomcat on Java 17.
 - Gatling 3.10.4 (the version from class).
 
 ## Traps already hit
