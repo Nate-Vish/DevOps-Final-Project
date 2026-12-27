@@ -1,0 +1,12 @@
+.DS_Store
+# Personal agent notes, never committed
+CLAUDE.local.md
+.claude/settings.local.json
+# Tool bundles and run output
+*.zip
+*.tar.gz
+apache-tomcat-*/
+gatling-charts-highcharts-bundle-*/
+results/
+target/
+node_modules/

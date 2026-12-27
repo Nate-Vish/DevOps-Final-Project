@@ -1,0 +1,54 @@
+# Team notes for people and their AI agents
+
+Everyone on the team works with their own Claude (or another agent) on a clone of this repo.
+This file is the shared context: read it first, then `ASSIGNMENT.md`. `CLAUDE.md` is a link to this file.
+
+## What we're building
+
+A small JSP web app, deployed to Tomcat by Jenkins straight from this repo, then monitored, tested with
+Selenium and load tested with Gatling, each triggered from Jenkins. The full task is in `ASSIGNMENT.md`.
+
+## Status
+
+- 2026-12-27: repo opened. Nothing built yet.
+- Keep this list current. One line per change of state, with the date.
+
+## Open decisions
+
+- Team members and the Tomcat folder name (it must include our names).
+- Due date and defense date.
+- Where the pipeline runs for the defense. It has to be demoed from a laptop.
+- Selenium IDE (`.side` file, item f) versus Playwright. The submission names `.side`, so Selenium IDE is the safe pick.
+- The bonus: a public address for the app.
+
+## Planned layout
+
+| Path | What goes there |
+|---|---|
+| `app/` | The JSP application, copied by Jenkins into Tomcat `webapps/<our-names>/` |
+| `jenkins/` | Job definitions or a `Jenkinsfile` for deploy, monitor, Selenium and Gatling |
+| `selenium/` | The `.side` file and how to run it headless |
+| `gatling/` | Simulations for max limit, load and stress, plus the HAR they came from |
+| `submission/` | Screenshots and PDFs for the 12 items |
+
+## How we work
+
+- Branch per task, pull request into `main`, one teammate looks at it before merging.
+- Write the task you're taking as a GitHub issue first, so two people don't build the same thing.
+- **This repo is public.** No passwords, tokens, API keys, personal phone numbers or home IP addresses in it.
+  Jenkins credentials and monitor keys stay in Jenkins or on your machine.
+- Downloaded tools (Tomcat, Jenkins, Gatling bundles) are not committed. Write the exact version and download
+  link in the folder's README instead.
+- Code, comments and commit messages in English. A commit message says why.
+
+## Versions we use
+
+- Tomcat 8.5.100 (the version from class). Tomcat 8.5 cannot compile some JSP under Java 21; use Java 17.
+- Gatling 3.10.4 (the version from class).
+
+## Traps already hit
+
+- In JSP an HTML comment that holds `<%= %>` still runs. Use `<%-- --%>`.
+- Quotes copied from the slides are curly and break JSP. Type straight quotes.
+- Gatling's built-in sample site (`computer-database.gatling.io`) no longer resolves.
+- Gatling's interactive menu doesn't accept piped input. Pass the simulation with `-s <class>`.
