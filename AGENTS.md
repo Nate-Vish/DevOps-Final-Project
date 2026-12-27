@@ -13,9 +13,13 @@ Selenium and load tested with Gatling, each triggered from Jenkins. The full tas
 - 2026-12-27: repo opened. Nothing built yet.
 - Keep this list current. One line per change of state, with the date.
 
+## Team
+
+Nathan (repo owner), Anita, Or, Leonid.
+
 ## Open decisions
 
-- Team members and the Tomcat folder name (it must include our names).
+- The Tomcat folder name (it must include our names).
 - Due date and defense date.
 - Where the pipeline runs for the defense. It has to be demoed from a laptop.
 - Selenium IDE (`.side` file, item f) versus Playwright. The submission names `.side`, so Selenium IDE is the safe pick.
