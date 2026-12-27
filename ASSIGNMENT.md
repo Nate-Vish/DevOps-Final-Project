@@ -1,8 +1,15 @@
 # The assignment
 
 Final project of "Introduction to DevOps" at HIT, lecturer Moshe Mamia. Shown in class on 2026-12-27.
-Transcribed from the class slides. The original photos are in `slides/`; if the text here and a photo disagree,
-the photo wins. The lecturer's email address is blurred in the photos because this repo is public.
+**The official document is [`ASSIGNMENT.pdf`](ASSIGNMENT.pdf)** (the lecturer's PDF). If anything here disagrees with it,
+the PDF wins. This text was first transcribed from class photos, kept in `slides/`. The lecturer's email address is
+blacked out in the PDF and blurred in the photos because this repo is public.
+
+From the PDF, not on the slides:
+
+- Groups of 4. The project is **50% of the final grade**.
+- Send it by **2027-01-09 at midnight**. After that date the grade goes down.
+- The bonus asks for a "public IP"; we use a public address (`https://devops.automate-s.com/`), which serves the same purpose.
 
 | Photo | What it shows |
 |---|---|
