@@ -13,11 +13,22 @@ Selenium and load tested with Gatling, each triggered from Jenkins. The full tas
 - 2026-12-27: repo opened. Roadmap written (`ROADMAP.md`).
 - 2026-12-27: phase 1 done: `app/` runs in Tomcat 8.5.100 as `webapps/nathan-anita-or-leonid/`, copied by hand until Jenkins does it in phase 2.
 - 2026-12-27: decided: we do the bonus, on a public subdomain of Nathan's domain `automate-s.com` (phase 7).
-- 2026-12-27: public address live at https://devops.automate-s.com/ through a Cloudflare Tunnel from Nathan's laptop.
+- 2026-12-27: public address live at https://devops.automate-s.com/ through a Cloudflare Tunnel from Nathan's MacBook Pro.
   Only the app folder is reachable; the bare address forwards to it; every other Tomcat path answers 404. The team opened it.
 - 2026-12-27: `SETUP.md` and `scripts/deploy.sh` / `deploy.bat` let every teammate run the app locally.
-- 2026-12-27: lecturer's rule: on defense day everything (Tomcat, Jenkins, monitor, Selenium, Gatling, public address) runs on one laptop, Nathan's.
+- 2026-12-27: lecturer's rule: on defense day everything (Tomcat, Jenkins, monitor, Selenium, Gatling, public address) runs on one computer.
+- 2026-12-27: decided: submission by email on **2027-01-09**, defense on **2027-01-10**. We do the bonus.
+- 2026-12-27: decided: the whole pipeline runs on Nathan's MacBook Pro at home; on defense day he presents it from his MacBook Air.
 - Keep this list current. One line per change of state, with the date.
+
+## Key dates and links
+
+| What | Where or when |
+|---|---|
+| The app, live | https://devops.automate-s.com/ |
+| This repo | https://github.com/Nate-Vish/DevOps-Final-Project |
+| Submission (12 items, by email) | 2027-01-09 |
+| Defense | 2027-01-10 |
 
 ## Team
 
@@ -25,8 +36,7 @@ Nathan (repo owner), Anita, Or, Leonid.
 
 ## Open decisions
 
-- The Tomcat folder name (it must include our names).
-- Due date and defense date.
+- Confirm with the lecturer that presenting the Pro from the Air meets his one-computer rule. If not, Nathan brings the Pro to class.
 - Selenium IDE (`.side` file, item f) versus Playwright. The submission names `.side`, so Selenium IDE is the safe pick.
 - Whether a Jenkins status check counts as the "monitor tool" for item e, or UptimeRobot is needed.
 
