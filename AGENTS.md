@@ -12,6 +12,9 @@ Selenium and load tested with Gatling, each triggered from Jenkins. The full tas
 
 - 2026-12-27: repo opened. Roadmap written (`ROADMAP.md`).
 - 2026-12-27: phase 1 done: `app/` runs in Tomcat 8.5.100 as `webapps/nathan-anita-or-leonid/`, copied by hand until Jenkins does it in phase 2.
+- 2026-12-27: decided: we do the bonus, on a public subdomain of Nathan's domain `automate-s.com` (phase 7).
+  The exact subdomain name is still open; the proposal is `devops.automate-s.com`.
+- 2026-12-27: `SETUP.md` and `scripts/deploy.sh` / `deploy.bat` let every teammate run the app locally.
 - Keep this list current. One line per change of state, with the date.
 
 ## Team
@@ -24,7 +27,6 @@ Nathan (repo owner), Anita, Or, Leonid.
 - Due date and defense date.
 - Where the pipeline runs for the defense. It has to be demoed from a laptop.
 - Selenium IDE (`.side` file, item f) versus Playwright. The submission names `.side`, so Selenium IDE is the safe pick.
-- The bonus: a public address for the app. Proposal: `devops.automate-s.com` through a Cloudflare Tunnel (see `ROADMAP.md`, phase 7).
 - Whether a Jenkins status check counts as the "monitor tool" for item e, or UptimeRobot is needed.
 
 ## Planned layout
@@ -32,6 +34,7 @@ Nathan (repo owner), Anita, Or, Leonid.
 | Path | What goes there |
 |---|---|
 | `app/` | The JSP application, copied by Jenkins into Tomcat `webapps/<our-names>/` |
+| `scripts/` | `deploy.sh` and `deploy.bat`: copy `app/` into Tomcat. Used by hand now, by Jenkins in phase 2 |
 | `jenkins/` | Job definitions or a `Jenkinsfile` for deploy, monitor, Selenium and Gatling |
 | `selenium/` | The `.side` file and how to run it headless |
 | `gatling/` | Simulations for max limit, load and stress, plus the HAR they came from |

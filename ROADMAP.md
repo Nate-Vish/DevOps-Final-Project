@@ -64,15 +64,16 @@ it produces (letters from `ASSIGNMENT.md`). Once phase 2 works, phases 3, 4 and 
 - Jobs `gatling-max-limit`, `gatling-load`, `gatling-stress` each run `gatling.sh -rm local -s <class>` and archive the report.
 - **Done:** two reports, each with a terminal summary screenshot, a PDF, and a written "what happened in the system".
 
-## Phase 7 (bonus, +10): public address (step 5)
+## Phase 7 (bonus, +10): public address (step 5). Decided: we do it
 
-- Expose Tomcat on a subdomain of `automate-s.com` (Nathan's domain; its DNS is on Cloudflare) through a Cloudflare Tunnel, with no port opened on any router. Proposed name: `devops.automate-s.com`. Only Nathan can create the DNS entry.
+- Expose Tomcat on a subdomain of `automate-s.com` (Nathan's domain; its DNS is on Cloudflare) through a Cloudflare Tunnel, with no port opened on any router. Proposed name: `devops.automate-s.com` (not final). Only Nathan can create the DNS entry.
 - Point the monitor (UptimeRobot), Selenium and Gatling at the public address, and rerun phases 3 to 6.
 - Risk: the tunnel adds latency and its own limits, and the graphs must still look good. Measure, don't assume.
 - **Done:** everything from phases 3 to 6 also passes against the public URL.
 
 ## Phase 8: submission and defense
 
+- Every teammate can run the app on their own laptop (`SETUP.md`), so any of us can present.
 - Collect the 12 items in `submission/`, write the explanations, and send the email.
 - Rehearse the defense: a live code change, the push, Jenkins deploys it, then steps 6 to 10, all within 15 minutes.
 - Everyone can answer questions on every phase, not only their own.
